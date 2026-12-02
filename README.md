@@ -14,7 +14,6 @@
 <!-- Social badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dhiaeddine%20Zarouan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhiaeddine-zarouan)
 [![GitHub](https://img.shields.io/badge/GitHub-DhiaZar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DhiaZar)
-[![Codeforces](https://img.shields.io/badge/Codeforces-hibernicadeus-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/hibernicadeus)
 [![Email](https://img.shields.io/badge/Email-dhiaeddinezarouan@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhiaeddinezarouan@gmail.com)
 
 </div>
@@ -98,7 +97,6 @@ public:
 
 ## `> github_stats`
 
-> ⚠️ **Note on stats cards:** The public `github-readme-stats.vercel.app` instance is rate-limited and often returns broken images. See the [fix guide](#stats-fix) below if yours aren't loading.
 
 <div align="center">
 
